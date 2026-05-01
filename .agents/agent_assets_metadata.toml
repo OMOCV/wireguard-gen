@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "xKea6Pz9l6YY2VrUkNMq8"
+uri = "file://project.tar.gz"
+type = "unspecified"
+title = "项目压缩包 (project.tar.gz)"
