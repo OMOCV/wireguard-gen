@@ -1,14 +1,3 @@
 uploads = []
 generated = []
-
-[[outputs]]
-id = "xKea6Pz9l6YY2VrUkNMq8"
-uri = "file://project.tar.gz"
-type = "unspecified"
-title = "项目压缩包 (project.tar.gz)"
-
-[[outputs]]
-id = "kWpOg9aWfudDkft7kklBD"
-uri = "file://source.tar.gz"
-type = "unspecified"
-title = "项目源码压缩包 (source.tar.gz)"
+outputs = []
