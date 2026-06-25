@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WireGuard Config Generator</title>
+    <meta name="description" content="WireGuard configuration generator migrated from Replit and deployed on Cloudflare." />
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: #f8fafc;
+        background:
+          radial-gradient(circle at 20% 20%, rgba(16,185,129,.22), transparent 34rem),
+          radial-gradient(circle at 80% 10%, rgba(59,130,246,.20), transparent 30rem),
+          #020617;
+      }
+      main {
+        width: min(1120px, calc(100% - 40px));
+        min-height: 100vh;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: 1.15fr .85fr;
+        gap: 56px;
+        align-items: center;
+        padding: 72px 0;
+      }
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        border: 1px solid rgba(52,211,153,.35);
+        background: rgba(16,185,129,.10);
+        color: #6ee7b7;
+        border-radius: 999px;
+        padding: 9px 14px;
+        font-size: 14px;
+        margin-bottom: 24px;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(42px, 8vw, 76px);
+        line-height: .95;
+        letter-spacing: -0.06em;
+      }
+      p { color: #cbd5e1; font-size: 18px; line-height: 1.8; max-width: 680px; }
+      .actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
+      a.button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        border-radius: 16px;
+        padding: 14px 18px;
+        font-weight: 700;
+      }
+      .primary { background: #34d399; color: #020617; }
+      .secondary { color: #f8fafc; border: 1px solid #334155; background: rgba(15,23,42,.72); }
+      .card {
+        border: 1px solid rgba(148,163,184,.18);
+        background: rgba(15,23,42,.72);
+        border-radius: 30px;
+        padding: 28px;
+        box-shadow: 0 30px 90px rgba(0,0,0,.38);
+        backdrop-filter: blur(18px);
+      }
+      .card h2 { margin: 0 0 18px; font-size: 20px; color: #6ee7b7; }
+      .item { border: 1px solid rgba(148,163,184,.14); background: rgba(2,6,23,.50); border-radius: 18px; padding: 16px; margin-top: 14px; }
+      .label { color: #94a3b8; font-size: 13px; margin-bottom: 7px; }
+      .value { color: #fff; word-break: break-word; }
+      footer { margin-top: 28px; color: #64748b; font-size: 13px; }
+      @media (max-width: 860px) { main { grid-template-columns: 1fr; gap: 32px; } }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <div class="badge">&#x1F6E1;&#xFE0F; Cloudflare Pages Deployment</div>
+        <h1>WireGuard Config Generator</h1>
+        <p>
+          This project has been migrated from Replit to GitHub and deployed on Cloudflare.
+          The public landing page is online; the full generator workflow is coming soon.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://github.com/OMOCV/wireguard-gen" target="_blank" rel="noreferrer">View GitHub Repo</a>
+          <a class="button secondary" href="https://wireguard.lmoo.de">wireguard.lmoo.de</a>
+        </div>
+      </section>
+      <aside class="card">
+        <h2>Deployment status</h2>
+        <div class="item"><div class="label">Source</div><div class="value">github.com/OMOCV/wireguard-gen</div></div>
+        <div class="item"><div class="label">Platform</div><div class="value">Cloudflare Pages</div></div>
+        <div class="item"><div class="label">Domain</div><div class="value">wireguard.lmoo.de</div></div>
+        <div class="item"><div class="label">Phase</div><div class="value">Landing page online &#x2705;</div></div>
+        <footer>Deployed via GitHub &#x2192; Cloudflare Pages</footer>
+      </aside>
+    </main>
+  </body>
+</html>
